@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 510 280" fill="none">
+  <defs>
+    <linearGradient id="leaf" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#a5ba84"/><stop offset="1" stop-color="#6d8958"/></linearGradient>
+    <linearGradient id="light" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#c5d19e"/><stop offset="1" stop-color="#91a974"/></linearGradient>
+    <g id="l">
+      <path d="M0 0 C-12 -20 -42 -27 -64 -22 C-49 -3 -23 9 0 0Z" fill="url(#leaf)" stroke="#607c50" stroke-width="1.25"/>
+      <path d="M0 0 Q-30 -13 -60 -21 M-15 -6 Q-23 -16 -33 -19 M-24 -10 Q-31 -19 -42 -22 M-34 -14 Q-40 -20 -50 -22 M-15 -6 Q-26 0 -35 -1 M-28 -12 Q-39 -5 -48 -9 M-42 -17 Q-49 -12 -54 -14" stroke="#526f45" stroke-width=".75" opacity=".8"/>
+    </g>
+    <g id="s">
+      <path d="M0 0 C-10 -18 -34 -26 -55 -23 C-42 -5 -19 8 0 0Z" fill="url(#light)" stroke="#78905e" stroke-width="1.2"/>
+      <path d="M0 0 Q-25 -13 -51 -22 M-14 -7 Q-21 -17 -30 -20 M-24 -12 Q-31 -20 -40 -23 M-15 -7 Q-23 -1 -31 -2 M-28 -14 Q-36 -7 -43 -10" stroke="#718957" stroke-width=".7"/>
+    </g>
+  </defs>
+  <g stroke="#9eaf86" opacity=".38" stroke-width="1">
+    <path d="M10 251 Q136 224 268 239 T515 231 M0 262 Q126 239 258 253 T515 246 M18 273 Q130 250 259 265 T515 260"/>
+    <path d="M313 18 C411 3 488 65 503 137 M330 7 C434 -5 502 54 516 112 M359 -2 C444 -5 502 33 526 79"/>
+  </g>
+  <g stroke="#61794d" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M258 267 C277 219 300 158 325 103 Q344 60 370 19" stroke-width="3.1"/>
+    <path d="M275 226 Q238 170 204 125 Q177 91 149 69 M297 172 Q342 145 386 103 Q412 77 426 50 M282 210 Q335 193 386 173 Q429 155 456 129 M307 149 Q287 99 279 51 M262 252 Q219 216 175 201 Q137 185 108 161" stroke-width="2.1"/>
+    <path d="M335 81 Q316 55 312 28 M366 124 Q372 89 367 64 M226 155 Q219 123 217 103 M330 193 Q349 171 360 151 M207 217 Q181 225 155 230" stroke-width="1.45"/>
+  </g>
+  <g>
+    <use href="#l" transform="translate(370 20) rotate(105) scale(.77)"/>
+    <use href="#s" transform="translate(357 42) rotate(28) scale(.88)"/>
+    <use href="#l" transform="translate(349 56) rotate(151) scale(.86)"/>
+    <use href="#l" transform="translate(338 79) rotate(22) scale(.95)"/>
+    <use href="#s" transform="translate(328 101) rotate(150) scale(1.1)"/>
+    <use href="#l" transform="translate(316 126) rotate(16) scale(.98)"/>
+    <use href="#s" transform="translate(306 150) rotate(144) scale(1.05)"/>
+    <use href="#s" transform="translate(279 52) rotate(72) scale(.66)"/>
+    <use href="#l" transform="translate(283 71) rotate(19) scale(.83)"/>
+    <use href="#s" transform="translate(289 91) rotate(149) scale(.81)"/>
+    <use href="#l" transform="translate(296 112) rotate(13) scale(.86)"/>
+    <use href="#s" transform="translate(312 30) rotate(70) scale(.58)"/>
+    <use href="#l" transform="translate(318 48) rotate(18) scale(.65)"/>
+    <use href="#s" transform="translate(326 63) rotate(147) scale(.66)"/>
+    <use href="#l" transform="translate(426 51) rotate(105) scale(.7)"/>
+    <use href="#s" transform="translate(413 72) rotate(24) scale(.81)"/>
+    <use href="#l" transform="translate(401 88) rotate(150) scale(.88)"/>
+    <use href="#s" transform="translate(386 104) rotate(18) scale(.95)"/>
+    <use href="#l" transform="translate(368 120) rotate(155) scale(.92)"/>
+    <use href="#s" transform="translate(368 65) rotate(76) scale(.63)"/>
+    <use href="#l" transform="translate(369 85) rotate(20) scale(.68)"/>
+    <use href="#s" transform="translate(456 129) rotate(124) scale(.7)"/>
+    <use href="#l" transform="translate(439 143) rotate(32) scale(.78)"/>
+    <use href="#s" transform="translate(420 154) rotate(157) scale(.85)"/>
+    <use href="#l" transform="translate(398 165) rotate(23) scale(.92)"/>
+    <use href="#s" transform="translate(377 176) rotate(158) scale(1.05)"/>
+    <use href="#l" transform="translate(360 152) rotate(103) scale(.63)"/>
+    <use href="#s" transform="translate(348 169) rotate(20) scale(.72)"/>
+    <use href="#l" transform="translate(149 69) rotate(5) scale(.66)"/>
+    <use href="#s" transform="translate(165 85) rotate(93) scale(.83)"/>
+    <use href="#l" transform="translate(180 101) rotate(4) scale(.91)"/>
+    <use href="#s" transform="translate(195 118) rotate(95) scale(.87)"/>
+    <use href="#l" transform="translate(210 139) rotate(5) scale(.92)"/>
+    <use href="#s" transform="translate(218 104) rotate(73) scale(.62)"/>
+    <use href="#l" transform="translate(221 122) rotate(20) scale(.66)"/>
+    <use href="#s" transform="translate(108 161) rotate(9) scale(.65)"/>
+    <use href="#l" transform="translate(131 180) rotate(87) scale(.8)"/>
+    <use href="#s" transform="translate(154 193) rotate(8) scale(.84)"/>
+    <use href="#l" transform="translate(176 202) rotate(94) scale(.84)"/>
+    <use href="#s" transform="translate(156 230) rotate(4) scale(.65)"/>
+    <use href="#l" transform="translate(200 219) rotate(153) scale(.84)"/>
+    <use href="#s" transform="translate(233 167) rotate(94) scale(.87)"/>
+    <use href="#l" transform="translate(247 191) rotate(8) scale(.96)"/>
+  </g>
+</svg>
