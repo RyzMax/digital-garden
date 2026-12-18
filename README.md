@@ -30,3 +30,6 @@
 ## Тесты
 
     npm test
+
+
+<img width="2423" height="1362" alt="изображение" src="https://github.com/user-attachments/assets/fddd3c63-950c-4e83-80c2-37ee6adaf2b7" />
